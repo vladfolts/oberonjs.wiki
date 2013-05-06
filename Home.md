@@ -15,3 +15,4 @@ But you can build a test html page locally and see how it works. Run build.cmd (
 * No inner procedures.
 * Bugs to fix in complex expressions (related to operator precedence).
 * Bugs to fix in visibility scopes.
+* All included tests are passing.
