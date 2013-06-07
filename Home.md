@@ -9,7 +9,7 @@ You can try the compiler online [here](http://oberspace.dyndns.org/oberonjs.html
 To build a test html page locally and see how it works run build.cmd (Python 2.x or 3.x is required). It will make _out/os.js (glued nodejs modules) and _out/oberonjs.html. Open oberonjs.html in the browser and try the compiler!
 
 ### State of development
-* Only one mudule can be compiled. No IMPORT's (IMPORT JS is supported to bind to JavaScript host (browser) environment).
+* Only one module can be compiled. No IMPORT's (IMPORT JS is supported to bind to JavaScript host (browser) environment).
 * No SYSTEM module.
 * No inner procedures.
 * Bugs to fix in visibility scopes.
