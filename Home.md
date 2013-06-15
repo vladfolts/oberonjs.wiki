@@ -11,6 +11,4 @@ To build a test html page locally and see how it works run build.cmd (Python 2.x
 ### State of development
 * Only one module can be compiled. No IMPORT's (IMPORT JS is supported to bind to JavaScript host (browser) environment).
 * No SYSTEM module.
-* No inner procedures.
-* Bugs to fix in visibility scopes.
 * All included tests are passing.
