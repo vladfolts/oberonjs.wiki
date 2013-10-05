@@ -13,3 +13,5 @@ To build a test html page locally and see how it works run build.cmd (Python 2.x
 * No SYSTEM module.
 * All included tests are passing.
 * Please report bugs or any deviations from language report.
+
+### [Implementation details](Original-report-refinements)
