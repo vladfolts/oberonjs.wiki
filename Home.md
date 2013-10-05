@@ -14,4 +14,4 @@ To build a test html page locally and see how it works run build.cmd (Python 2.x
 * All included tests are passing.
 * Please report bugs or any deviations from language report.
 
-### [Implementation details](Original-report-refinements)
+### [Implementation details](/vladfolts/oberonjs/wiki/Original-report-refinements)
