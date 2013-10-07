@@ -40,6 +40,7 @@ Full example:
     VAR result: T;
     BEGIN
     	NEW(result);
+        result.hiddenField := 123;
     	RETURN result
     END init;
 
