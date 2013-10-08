@@ -58,3 +58,13 @@ Full example:
     	p := impl.init();
     	impl.do(p);
     END test.
+
+2. Variables default values
+---------------------------
+All variables have zero as a default value (before first assignment). For pointer/procedure types it is NIL. For sets - empty set.
+
+    MODULE m;
+    VAR r: RECORD field: INTEGER END;
+    BEGIN
+        ASSERT(r.field = 0);
+    END m.
