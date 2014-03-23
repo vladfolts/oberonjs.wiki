@@ -4,6 +4,7 @@ Original oberon does not allow to denote procedure call result if it returns poi
     selector = "." ident | "[" ExpList "]" | "^" | "(" qualident ")" | ActualParameters.
 
 Example:
+
     MODULE Test;
     TYPE 
         Proc = PROCEDURE;
@@ -18,7 +19,7 @@ Example:
         RETURN proc
     END getProc;
 
-    PROCEDURE getRecord(): Proc;
+    PROCEDURE getRecord(): T;
     VAR
         result: T;
     BEGIN
