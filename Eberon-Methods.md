@@ -44,6 +44,7 @@ Example:
         END;
     END Triangle.draw;
 
+ **SELF** acts as s variable of record instance. If pointer type is needed than a special syntax can be used to reference a pointer to record instance: **SELF(POINTER)**. The compiler check if **SELF(POINTER)** was used in record methods and forbids to declare variables of such types - only pointer (created with NEW) can be declared.
 
 ### Semantics
 Methods semantics basically the same as in popular OOP languages (Java, C#, C++).
