@@ -5,7 +5,8 @@ Ternary operator can be used as a shortcut for the IF/ELSE statement.
 	condition ? a : b
 
 _condition_ is a boolean expression.
-_a_ and _b_ are expressions to evaluate: _a_ when condition is TRUE and _b_ when condition is FALSE.
+
+_a_ and _b_ are expressions to evaluate. The operator returns _a_ when condition is TRUE and _b_ when condition is FALSE.
 
 ### Example
 
@@ -21,7 +22,7 @@ _a_ and _b_ are expressions to evaluate: _a_ when condition is TRUE and _b_ when
 		RETURN result;
 	END;
 
-This code may be rewritten much shorter and clearer using ternary operator:
+This code above may be rewritten in much shorter and cleaner manner using ternary operator:
 
 	PROCEDURE max(a, b: INTEGER): INTEGER;
 		RETURN a > b ? a : b;
