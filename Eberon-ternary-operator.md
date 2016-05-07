@@ -4,8 +4,7 @@ Ternary operator can be used as a shortcut for the IF/ELSE statement.
 
 	condition ? a : b
 
-_condition_ is a boolean expression.
-
+_condition_ is a boolean expression.  
 _a_ and _b_ are expressions to evaluate. The operator returns _a_ when condition is TRUE and _b_ when condition is FALSE.
 
 ### Example
