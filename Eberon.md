@@ -17,7 +17,6 @@ Eberon basically extends original Oberon (excluding additional [restrictions](#r
 * [[Operator NEW|eberon-operator-NEW]]
 * [[Ternary operator|eberon-ternary-operator]]
 * [[Syntax relaxations|eberon-syntax-relaxations]]
-* Non-scalar variables (arrays and records) can be exported (forbidden in oberon for some unknown reason).
 
 ### Restrictions
 * [[Non-VAR arguments are read-only|eberon-non-VAR-arguments-are-read-only]]
